@@ -1,0 +1,22 @@
+{
+    "cycle_count": 24219,
+    "cycles_per_second": 13100.64298457085,
+    "fabric_x": 11,
+    "fabric_y": 3,
+    "hwtile_count": 13,
+    "idle_ce_cycles": 18874,
+    "idle_wavelet_cycles": 18925,
+    "init_time": 0.032438039779663086,
+    "iotile_count": 4,
+    "nodes": 1,
+    "nultile_count": 44,
+    "sim_stop_cause": "Stop due to user request",
+    "sim_time": 1.8486878871917725,
+    "simulated_tile_count": 17,
+    "sunset_count": 0,
+    "threads": 5,
+    "tile_count": 61,
+    "tile_cycles_per_second": 222710.93073770445,
+    "tile_cycles_per_second_per_thread": 44542.18614754089,
+    "total_time": 1.8811259269714355
+}
